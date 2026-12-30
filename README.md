@@ -10,6 +10,8 @@
 
 ## Deployment
 
+Live prototype: https://cleardesk-sankalp.vercel.app
+
 ## Repository Structure
 
 - [01_user_research.md](./01_user_research.md)
