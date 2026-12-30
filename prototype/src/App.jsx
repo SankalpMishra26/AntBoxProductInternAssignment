@@ -148,19 +148,18 @@ export default function App() {
   }
 
   return (
-    <div className="h-screen w-screen overflow-hidden flex flex-col bg-slate-50 text-slate-900">
+    <div className="min-h-screen md:h-screen w-full md:overflow-hidden flex flex-col bg-[#f3f5f8] text-slate-900">
       <TopBar
         activeView={activeView}
         setActiveView={setActiveView}
         pendingCount={pendingCount}
         auditCount={auditLog.length}
         threshold={threshold}
-        trustMetrics={trustMetrics}
         onReset={handleResetDemo}
       />
 
       {activeView === 'triage' ? (
-        <div className="flex-1 flex flex-col md:flex-row min-h-0 overflow-hidden">
+        <div className="flex-1 flex flex-col md:flex-row min-h-0 md:overflow-hidden">
           <TicketQueue
             tickets={INITIAL_TICKETS}
             selectedTicketId={selectedTicket.id}

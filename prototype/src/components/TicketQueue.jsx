@@ -72,7 +72,7 @@ export default function TicketQueue({
   const remainingCount = tickets.filter((t) => !resolvedMap[t.id]).length
 
   return (
-    <aside className="w-full md:w-[272px] lg:w-[292px] border-r border-slate-200 bg-white flex flex-col shrink-0 min-h-0">
+    <aside className="w-full md:w-[280px] lg:w-[300px] border-b md:border-b-0 md:border-r border-slate-200/90 bg-white flex flex-col shrink-0 min-h-0">
       {/* Queue header */}
       <div className="px-4 py-3 border-b border-slate-100 flex items-center justify-between">
         <div>
@@ -102,12 +102,12 @@ export default function TicketQueue({
               onClick={() => onSelectTicket(ticket.id)}
               className={`w-full text-left px-4 py-3.5 transition-colors relative cursor-pointer ${
                 isSelected
-                  ? 'bg-slate-50/95'
-                  : 'bg-white hover:bg-slate-50/60'
+                  ? 'bg-indigo-50/55'
+                  : 'bg-white hover:bg-slate-50/80'
               }`}
             >
               {isSelected && (
-                <span className="absolute left-0 top-0 bottom-0 w-0.5 bg-slate-900" />
+                <span className="absolute left-0 top-0 bottom-0 w-1 bg-indigo-600 rounded-r" />
               )}
 
               <div className="flex items-start justify-between gap-2">

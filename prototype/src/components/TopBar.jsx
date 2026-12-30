@@ -15,18 +15,18 @@ export default function TopBar({
   onReset,
 }) {
   return (
-    <header className="h-14 border-b border-slate-200 bg-white px-4 flex items-center justify-between gap-4 shrink-0 z-20">
+    <header className="h-14 border-b border-slate-200/90 bg-white/95 backdrop-blur px-4 flex items-center justify-between gap-3 shrink-0 z-20 shadow-[0_1px_2px_rgba(15,23,42,0.04)] sticky top-0">
       {/* Brand + Navigation */}
-      <div className="flex items-center gap-5 min-w-0">
+      <div className="flex items-center gap-4 min-w-0">
         <div className="flex items-center gap-2.5 shrink-0">
-          <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-slate-900 text-white">
+          <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-slate-900 to-indigo-900 text-white shadow-sm">
             <ShieldCheck className="h-4 w-4" />
           </div>
-          <div className="leading-none">
-            <span className="text-sm font-semibold tracking-tight text-slate-900">
+          <div className="leading-none flex items-center">
+            <span className="text-[15px] font-semibold tracking-tight text-slate-900">
               ClearDesk
             </span>
-            <span className="hidden sm:inline-block ml-2 rounded border border-slate-200 bg-slate-50 px-1.5 py-0.5 text-[10px] font-medium text-slate-500">
+            <span className="hidden sm:inline-block ml-2 rounded-md border border-indigo-100 bg-indigo-50/70 px-1.5 py-0.5 text-[10px] font-medium text-indigo-700">
               Refunds
             </span>
           </div>

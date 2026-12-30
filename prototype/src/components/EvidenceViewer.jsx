@@ -130,7 +130,7 @@ export default function EvidenceViewer({
   ]
 
   return (
-    <aside className="w-full xl:w-[372px] border-l border-slate-200 bg-slate-50/50 flex flex-col shrink-0 min-h-0">
+    <aside className="w-full xl:w-[384px] border-t xl:border-t-0 xl:border-l border-slate-200/90 bg-[#f8fafc] flex flex-col shrink-0 min-h-0">
       {/* Header */}
       <div className="px-4 py-3 border-b border-slate-200 bg-white">
         <div className="flex items-center justify-between">

@@ -34,12 +34,12 @@ export default function OnboardingModal({
   }
 
   return (
-    <div className="fixed inset-0 z-40 flex items-center justify-center bg-slate-950/35 backdrop-blur-[2px] p-4 animate-fade-in">
-      <div className="w-full max-w-xl rounded-2xl border border-slate-200 bg-white shadow-2xl shadow-slate-900/12 overflow-hidden">
+    <div className="fixed inset-0 z-40 flex items-center justify-center bg-slate-950/45 backdrop-blur-xs p-4 animate-fade-in overflow-y-auto">
+      <div className="w-full max-w-xl rounded-2xl border border-slate-200/90 bg-white shadow-[0_24px_60px_-15px_rgba(15,23,42,0.28)] overflow-hidden my-auto">
         {/* Header */}
-        <div className="flex items-center justify-between border-b border-slate-100 px-6 py-4 bg-slate-50/60">
-          <div className="flex items-center gap-2.5">
-            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-slate-900 text-white shadow-xs">
+        <div className="flex items-center justify-between border-b border-slate-100 px-6 py-4 bg-gradient-to-r from-slate-50 via-white to-indigo-50/40">
+          <div className="flex items-center gap-3">
+            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-slate-900 to-indigo-900 text-white shadow-sm">
               <ShieldCheck className="h-4.5 w-4.5" />
             </div>
             <div>
@@ -190,7 +190,7 @@ export default function OnboardingModal({
                   onClick={() => setStep(2)}
                   className="inline-flex items-center gap-2 rounded-lg bg-slate-900 px-4 py-2.5 text-sm font-medium text-white hover:bg-slate-800 transition-colors cursor-pointer"
                 >
-                  Continue to Knowledge Sync
+                  Continue to Policies &amp; Queue
                   <ArrowRight className="h-4 w-4" />
                 </button>
               </div>

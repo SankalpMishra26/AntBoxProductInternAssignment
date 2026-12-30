@@ -123,10 +123,10 @@ export default function TicketDetail({
   }
 
   return (
-    <main className="flex-1 min-w-0 bg-white overflow-y-auto">
-      <div className="max-w-3xl mx-auto px-5 py-6 lg:px-8 space-y-5">
+    <main className="flex-1 min-w-0 bg-[#f3f5f8] md:overflow-y-auto">
+      <div className="max-w-3xl mx-auto px-4 py-5 sm:px-6 lg:px-8 space-y-4">
         {/* Ticket header */}
-        <div className="space-y-3 border-b border-slate-100 pb-5">
+        <div className="space-y-3 rounded-2xl border border-slate-200/90 bg-white p-5 shadow-[0_1px_2px_rgba(15,23,42,0.04)]">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div className="flex items-center gap-2 text-xs text-slate-500 font-mono">
               <span className="font-semibold text-slate-700">{ticket.id}</span>
@@ -195,10 +195,10 @@ export default function TicketDetail({
           {ticket.messages.map((msg, idx) => (
             <div
               key={idx}
-              className={`rounded-xl border p-4 text-sm leading-relaxed ${
+              className={`rounded-xl border p-4 text-sm leading-relaxed shadow-[0_1px_2px_rgba(15,23,42,0.03)] ${
                 msg.isCustomer
-                  ? 'border-slate-200 bg-slate-50/70'
-                  : 'border-indigo-100 bg-indigo-50/35'
+                  ? 'border-slate-200/90 bg-white'
+                  : 'border-indigo-200/70 bg-gradient-to-br from-indigo-50/70 to-white'
               }`}
             >
               <div className="flex items-center justify-between gap-2 mb-1.5">
@@ -218,7 +218,7 @@ export default function TicketDetail({
         </div>
 
         {/* AI Recommendation & Citation Bar */}
-        <div className="rounded-xl border border-slate-200 bg-white shadow-xs overflow-hidden">
+        <div className="rounded-2xl border border-slate-200/90 bg-white shadow-[0_1px_3px_rgba(15,23,42,0.05)] overflow-hidden">
           <div className="flex items-center justify-between px-4 py-2.5 border-b border-slate-100 bg-slate-50/70">
             <div className="flex items-center gap-1.5 text-xs font-semibold text-slate-800">
               <Sparkles className="h-3.5 w-3.5 text-indigo-600" />
