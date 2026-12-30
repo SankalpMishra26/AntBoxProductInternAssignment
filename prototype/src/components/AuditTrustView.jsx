@@ -1,11 +1,46 @@
 import {
   CheckCircle2,
+  Download,
   GitBranch,
   Inbox,
   ShieldAlert,
   ShieldCheck,
   Sparkles,
 } from 'lucide-react'
+
+function downloadAuditCsv(auditLog) {
+  const headers = [
+    'Timestamp',
+    'Ticket ID',
+    'Customer',
+    'AI Suggestion',
+    'Human Decision',
+    'Override Reason',
+    'Rule Learned',
+  ]
+  const escape = (val) => `"${String(val ?? '').replace(/"/g, '""')}"`
+  const rows = auditLog.map((e) =>
+    [
+      e.timestamp,
+      e.ticketId,
+      e.customer,
+      e.aiSuggestion,
+      e.humanDecision,
+      e.overrideReason,
+      e.ruleLearned,
+    ]
+      .map(escape)
+      .join(','),
+  )
+  const csv = [headers.join(','), ...rows].join('\n')
+  const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' })
+  const url = URL.createObjectURL(blob)
+  const link = document.createElement('a')
+  link.href = url
+  link.download = 'cleardesk-audit-log.csv'
+  link.click()
+  URL.revokeObjectURL(url)
+}
 
 export default function AuditTrustView({
   auditLog,
@@ -109,9 +144,21 @@ export default function AuditTrustView({
             <h2 className="text-sm font-semibold text-slate-900">
               Live Decision Audit Log
             </h2>
-            <span className="text-xs text-slate-400 tabular-nums">
-              {auditLog.length} {auditLog.length === 1 ? 'entry' : 'entries'}
-            </span>
+            <div className="flex items-center gap-3">
+              <span className="text-xs text-slate-400 tabular-nums">
+                {auditLog.length} {auditLog.length === 1 ? 'entry' : 'entries'}
+              </span>
+              {auditLog.length > 0 && (
+                <button
+                  type="button"
+                  onClick={() => downloadAuditCsv(auditLog)}
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-[11px] font-medium text-slate-700 hover:bg-slate-50 hover:text-slate-900 transition-colors cursor-pointer"
+                >
+                  <Download className="h-3.5 w-3.5" />
+                  Export CSV
+                </button>
+              )}
+            </div>
           </div>
 
           {auditLog.length === 0 ? (
