@@ -44,10 +44,10 @@ export default function OnboardingModal({
             </div>
             <div>
               <h1 className="text-sm font-semibold text-slate-900 tracking-tight">
-                TrustDesk Copilot · Day-1 Setup
+                ClearDesk · Quick Setup
               </h1>
               <p className="text-xs text-slate-500">
-                First verified triage in under 2 minutes
+                Ready in under 2 minutes
               </p>
             </div>
           </div>

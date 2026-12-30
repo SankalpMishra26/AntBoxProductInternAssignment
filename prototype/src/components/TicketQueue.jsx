@@ -77,7 +77,7 @@ export default function TicketQueue({
       <div className="px-4 py-3 border-b border-slate-100 flex items-center justify-between">
         <div>
           <h2 className="text-xs font-semibold uppercase tracking-wider text-slate-500">
-            Active Queue
+            Queue
           </h2>
           <p className="text-[11px] text-slate-400 mt-0.5">
             {remainingCount} awaiting review · {tickets.length} total
@@ -156,7 +156,7 @@ export default function TicketQueue({
           <div className="flex items-center gap-1.5">
             <ShieldCheck className="h-3.5 w-3.5 text-slate-700" />
             <span className="text-[11px] font-semibold text-slate-700">
-              Team Trust &amp; Calibration
+              Team Trust
             </span>
           </div>
           <button

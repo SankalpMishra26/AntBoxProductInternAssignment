@@ -12,7 +12,6 @@ export default function TopBar({
   pendingCount,
   auditCount,
   threshold,
-  trustMetrics,
   onReset,
 }) {
   return (
@@ -25,10 +24,10 @@ export default function TopBar({
           </div>
           <div className="leading-none">
             <span className="text-sm font-semibold tracking-tight text-slate-900">
-              TrustDesk
+              ClearDesk
             </span>
             <span className="hidden sm:inline-block ml-2 rounded border border-slate-200 bg-slate-50 px-1.5 py-0.5 text-[10px] font-medium text-slate-500">
-              Refunds &amp; Escalations
+              Refunds
             </span>
           </div>
         </div>
@@ -66,7 +65,7 @@ export default function TopBar({
             }`}
           >
             <Activity className="h-3.5 w-3.5" />
-            <span>Audit Log &amp; Trust</span>
+            <span>Audit Log</span>
             {auditCount > 0 && (
               <span className="ml-0.5 rounded-full bg-indigo-100 px-1.5 py-0.2 text-[10px] tabular-nums font-semibold text-indigo-700">
                 {auditCount}
@@ -76,42 +75,11 @@ export default function TopBar({
         </nav>
       </div>
 
-      {/* Right side: compact Trust widget + threshold pill + Reset Demo */}
-      <div className="flex items-center gap-2.5 shrink-0">
-        {/* Compact Team Trust & Calibration pill */}
-        <button
-          type="button"
-          onClick={() => setActiveView('audit')}
-          title="View Team Trust & Calibration"
-          className="hidden lg:flex items-center gap-3 rounded-lg border border-slate-200 bg-slate-50/80 px-3 py-1.5 text-xs hover:bg-slate-100/80 transition-colors cursor-pointer"
-        >
-          <div className="flex items-center gap-1.5">
-            <span className="text-slate-500">Agreement</span>
-            <span className="font-semibold tabular-nums text-slate-900">
-              {trustMetrics.agreementRate === null
-                ? '—'
-                : `${trustMetrics.agreementRate}%`}
-            </span>
-          </div>
-          <span className="h-3 w-px bg-slate-200" />
-          <div className="flex items-center gap-1.5">
-            <span className="text-slate-500">Overrides</span>
-            <span className="font-semibold tabular-nums text-indigo-700">
-              {trustMetrics.overridesLearned}
-            </span>
-          </div>
-          <span className="h-3 w-px bg-slate-200" />
-          <div className="flex items-center gap-1.5">
-            <span className="text-slate-500">Guardrails</span>
-            <span className="font-semibold tabular-nums text-rose-700">
-              {trustMetrics.guardrailsTriggered}
-            </span>
-          </div>
-        </button>
-
-        <div className="hidden md:flex items-center gap-1.5 rounded-lg border border-rose-200/80 bg-rose-50/60 px-2.5 py-1.5 text-[11px] font-medium text-rose-700">
-          <Lock className="h-3 w-3" />
-          <span className="tabular-nums">Lock &gt;${threshold.toLocaleString()}</span>
+      {/* Right side: threshold pill + Reset Demo */}
+      <div className="flex items-center gap-2 shrink-0">
+        <div className="hidden md:flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1.5 text-[11px] font-medium text-slate-700">
+          <Lock className="h-3 w-3 text-rose-500" />
+          <span className="tabular-nums">Manual lock &gt;${threshold.toLocaleString()}</span>
         </div>
 
         <button

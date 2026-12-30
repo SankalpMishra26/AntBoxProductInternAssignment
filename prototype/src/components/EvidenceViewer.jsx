@@ -47,7 +47,7 @@ function WireReceiptPreview() {
           </div>
           <div className="flex justify-between">
             <span className="text-slate-400">Beneficiary</span>
-            <span className="font-medium text-slate-700">TrustDesk SaaS Inc.</span>
+            <span className="font-medium text-slate-700">ClearDesk SaaS Inc.</span>
           </div>
           <div className="flex justify-between">
             <span className="text-slate-400">Amount</span>

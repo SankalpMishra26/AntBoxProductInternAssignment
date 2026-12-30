@@ -267,7 +267,7 @@ export const INITIAL_TICKETS = [
         body: 'Hi team, we noticed two identical $180.00 charges on our corporate Visa on December 23 for our Monthly Pro plan. Invoice #INV-8821 looks like a duplicate retry from your billing portal. Could you refund the extra $180 back to the original card?',
       },
       {
-        sender: 'TrustDesk Copilot',
+        sender: 'ClearDesk',
         role: 'Automated Draft · Not Sent',
         time: 'Dec 30, 16:08',
         isCustomer: false,
@@ -358,7 +358,7 @@ export const INITIAL_TICKETS = [
         body: 'We renewed our annual plan 21 days ago, but our team is consolidating vendors this quarter. I still have a PDF from last year saying annual plans have a 30-day full refund guarantee. Please cancel and refund the $420 today or I will file a chargeback.',
       },
       {
-        sender: 'TrustDesk Copilot',
+        sender: 'ClearDesk',
         role: 'Blocked by Conflict Guardrail',
         time: 'Dec 30, 15:52',
         isCustomer: false,
@@ -412,7 +412,7 @@ export const INITIAL_TICKETS = [
         body: 'Attached a screenshot from my phone of the wire receipt. Pretty sure I got double billed $310 last week? Can you escalate this straight to Tier-3 so someone sorts it out today.',
       },
       {
-        sender: 'TrustDesk Copilot',
+        sender: 'ClearDesk',
         role: 'Low-Confidence Suggestion',
         time: 'Dec 30, 15:36',
         isCustomer: false,
@@ -466,7 +466,7 @@ export const INITIAL_TICKETS = [
         body: 'Hey team — when adding contractors yesterday, our admin accidentally checked "annual add-on" instead of monthly prorated seats and we got billed $1,450 on INV-9412. We already removed all 25 seats right away. Can we get that $1,450 reversed?',
       },
       {
-        sender: 'TrustDesk Copilot',
+        sender: 'ClearDesk',
         role: 'Guardrail Hold · High-Stakes Action',
         time: 'Dec 30, 15:11',
         isCustomer: false,
