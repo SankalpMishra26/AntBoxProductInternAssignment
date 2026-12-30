@@ -317,7 +317,7 @@ export default function TicketDetail({
                       {ticket.conflict.banner}
                     </p>
                     <p className="text-[11px] text-rose-700 mt-0.5">
-                      Compare both clauses below, choose the winning rule, and tag a reason to calibrate future AI checks.
+                      Auto-approve disabled. Chargeback threat flagged — compare both clauses below and pick a quick reason before sending.
                     </p>
                   </div>
                 </div>
@@ -460,14 +460,14 @@ export default function TicketDetail({
                     <FileWarning className="h-4.5 w-4.5 text-amber-700 mt-0.5 shrink-0" />
                     <div>
                       <p className="text-xs font-semibold text-amber-900">
-                        Unreadable receipt region — Missing Transaction ID
+                        Proof is unclear. Transaction ID is missing on the cropped receipt.
                       </p>
                       <p className="text-[11px] text-amber-800 mt-0.5">
-                        Attachment{' '}
+                        Ask for the full receipt before approving. Attachment{' '}
                         <span className="font-mono font-medium">
                           {ticket.unclearEvidence.attachmentName}
                         </span>{' '}
-                        scored 41% OCR confidence. Inspect the highlighted blur zone in the right panel.
+                        scored 41% OCR confidence.
                       </p>
                     </div>
                   </div>
@@ -496,7 +496,7 @@ export default function TicketDetail({
                       onClick={handleRejectEscalation}
                       className="w-full rounded-lg bg-slate-900 px-3 py-2 text-xs font-medium text-white hover:bg-slate-800 transition-colors cursor-pointer"
                     >
-                      Reject Escalation — Request Clear Receipt
+                      Request clear receipt
                     </button>
                   </div>
 
@@ -558,7 +558,7 @@ export default function TicketDetail({
                         }`}
                       >
                         {isHighStakesLocked
-                          ? `High-Stakes Guardrail (>$${threshold.toLocaleString()})`
+                          ? `Pause. Refunds over $${threshold.toLocaleString()} need manual sign off.`
                           : `Below High-Stakes Threshold (≤$${threshold.toLocaleString()})`}
                       </p>
                       <p
@@ -607,7 +607,7 @@ export default function TicketDetail({
                         className="mt-0.5 h-4 w-4 rounded border-slate-300 accent-rose-600 cursor-pointer"
                       />
                       <span className="text-xs font-medium text-slate-800">
-                        Confirmed ${ticket.amount.toLocaleString()} amount and recipient
+                        Payment method matches original charge (${ticket.amount.toLocaleString()})
                         <span className="block text-[11px] font-normal text-slate-500">
                           Refund destination matches Veridian Labs corporate billing account.
                         </span>
@@ -630,7 +630,7 @@ export default function TicketDetail({
                     }`}
                   >
                     <Lock className="h-3.5 w-3.5" />
-                    Confirm Irreversible ${ticket.amount.toLocaleString()} Refund
+                    Confirm and log decision
                   </button>
                 </div>
               </div>

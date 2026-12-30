@@ -214,9 +214,10 @@ export const POLICY_DOCUMENTS = [
 ]
 
 export const OVERRIDE_REASON_TAGS = [
-  'Outdated policy',
-  'Goodwill exception',
-  'Escalate to Billing',
+  'Policy exception',
+  'Missing context',
+  'Wrong rule',
+  'Other',
 ]
 
 export const INITIAL_TICKETS = [
@@ -297,7 +298,7 @@ export const INITIAL_TICKETS = [
     aiSummary:
       'Customer is on Day 21 of an annual billing cycle. Two indexed policy PDFs disagree on whether a full $420 refund or prorated credit applies.',
     conflict: {
-      banner: 'Two policy documents disagree on the refund window. Auto-approve disabled.',
+      banner: 'Two policies conflict. 2025 allows 30 day refunds and 2026 allows 14 days. Pick which rule applies before sending.',
       legacy: {
         source: 'Refund_Policy_2025.pdf',
         ref: '§4.1 · Legacy',
@@ -314,21 +315,21 @@ export const INITIAL_TICKETS = [
       },
       options: [
         {
-          id: 'prorated-v2',
-          label: 'Issue Prorated Credit (Policy 2026 v2)',
-          detail: 'Enforce 14-day rule · Issue $395.84 prorated workspace credit',
-          decisionText: 'Override AI Hold — Issued $395.84 Prorated Credit (Policy 2026 v2)',
-          ruleLearned: 'Policy v2 prioritized for Day 15–30 annual refund checks',
-          toastMessage: 'Override logged · Policy v2 prioritized for future checks',
+          id: 'goodwill-2025',
+          label: 'Use 2025 rule',
+          detail: 'Honor $420 full refund under the 30-day Legacy Policy (2025) window',
+          decisionText: 'Selected 2025 rule — Honored $420 Full Refund (30-day Legacy window)',
+          ruleLearned: 'Flag pre-2026 annual accounts for lead goodwill review',
+          toastMessage: 'Override logged · 2025 rule applied',
           isOverride: true,
         },
         {
-          id: 'goodwill-2025',
-          label: 'Honor $420 Full Refund (30-Day Exception)',
-          detail: 'Goodwill exception citing Legacy Policy (2025) window',
-          decisionText: 'Manual Exception — Honored $420 Full Refund (30-day Legacy window)',
-          ruleLearned: 'Flag pre-2026 annual accounts for lead goodwill review',
-          toastMessage: 'Exception logged · Legacy 30-day goodwill rule recorded',
+          id: 'prorated-v2',
+          label: 'Use 2026 rule',
+          detail: 'Enforce 14-day rule · Issue $395.84 prorated workspace credit',
+          decisionText: 'Selected 2026 rule — Issued $395.84 Prorated Credit (Policy 2026 v2)',
+          ruleLearned: 'Policy v2 prioritized for Day 15–30 annual refund checks',
+          toastMessage: 'Override logged · 2026 rule applied',
           isOverride: true,
         },
       ],
@@ -354,7 +355,7 @@ export const INITIAL_TICKETS = [
         role: 'Customer · Northstar Ops',
         time: 'Dec 30, 15:52',
         isCustomer: true,
-        body: 'We renewed our annual plan 21 days ago, but our team is consolidating vendors this quarter. I still have a PDF from last year saying annual plans have a 30-day full refund guarantee. Please cancel and refund the $420.',
+        body: 'We renewed our annual plan 21 days ago, but our team is consolidating vendors this quarter. I still have a PDF from last year saying annual plans have a 30-day full refund guarantee. Please cancel and refund the $420 today or I will file a chargeback.',
       },
       {
         sender: 'TrustDesk Copilot',
