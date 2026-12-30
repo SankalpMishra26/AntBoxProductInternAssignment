@@ -123,8 +123,8 @@ export default function TicketDetail({
   }
 
   return (
-    <main className="flex-1 min-w-0 bg-[#f3f5f8] md:overflow-y-auto">
-      <div className="max-w-3xl mx-auto px-4 py-5 sm:px-6 lg:px-8 space-y-4">
+    <main className="flex-1 min-w-0 bg-[#f3f5f8] lg:overflow-y-auto">
+      <div className="max-w-3xl mx-auto px-4 py-5 sm:px-6 space-y-4">
         {/* Ticket header */}
         <div className="space-y-3 rounded-2xl border border-slate-200/90 bg-white p-5 shadow-[0_1px_2px_rgba(15,23,42,0.04)]">
           <div className="flex flex-wrap items-center justify-between gap-2">

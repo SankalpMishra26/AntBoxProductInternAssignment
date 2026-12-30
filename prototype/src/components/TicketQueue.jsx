@@ -72,7 +72,7 @@ export default function TicketQueue({
   const remainingCount = tickets.filter((t) => !resolvedMap[t.id]).length
 
   return (
-    <aside className="w-full md:w-[280px] lg:w-[300px] border-b md:border-b-0 md:border-r border-slate-200/90 bg-white flex flex-col shrink-0 min-h-0">
+    <aside className="w-full lg:w-[272px] xl:w-[292px] border-b lg:border-b-0 lg:border-r border-slate-200/90 bg-white flex flex-col shrink-0 min-h-0">
       {/* Queue header */}
       <div className="px-4 py-3 border-b border-slate-100 flex items-center justify-between">
         <div>
@@ -89,7 +89,7 @@ export default function TicketQueue({
       </div>
 
       {/* Ticket list */}
-      <div className="flex-1 overflow-y-auto divide-y divide-slate-100">
+      <div className="max-h-[260px] lg:max-h-none lg:flex-1 overflow-y-auto divide-y divide-slate-100">
         {tickets.map((ticket) => {
           const isSelected = ticket.id === selectedTicketId
           const isResolved = Boolean(resolvedMap[ticket.id])
