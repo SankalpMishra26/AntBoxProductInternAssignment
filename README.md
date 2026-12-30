@@ -21,6 +21,7 @@ A 4 week sprint scope grounded in interviews with three event and society leads 
 - [01_user_research.md](./01_user_research.md)
 - [02_competitive_teardown.md](./02_competitive_teardown.md)
 - [03_prd_and_strategy.md](./03_prd_and_strategy.md)
+- [04_usability_and_iteration.md](./04_usability_and_iteration.md)
 - [05_metrics_and_experiment.md](./05_metrics_and_experiment.md)
 - [prototype/](./prototype/)
 
