@@ -73,10 +73,10 @@ export default function OnboardingModal({
             <div className="space-y-6">
               <div>
                 <h2 className="text-lg font-semibold text-slate-900 tracking-tight">
-                  Configure workflow & guardrails
+                  Set your refund rule
                 </h2>
                 <p className="text-sm text-slate-500 mt-1">
-                  Start with one high-volume workflow and define when the copilot must pause for human sign-off.
+                  Pick the amount where refunds must wait for a manual sign-off.
                 </p>
               </div>
 
@@ -199,14 +199,14 @@ export default function OnboardingModal({
             <div className="space-y-6">
               <div>
                 <h2 className="text-lg font-semibold text-slate-900 tracking-tight">
-                  Connect policies & live ticket queue
+                  Load sample policies &amp; tickets
                 </h2>
                 <p className="text-sm text-slate-500 mt-1">
-                  Load the sample workspace to test inline citations, policy conflict checks, unclear inputs, and your{' '}
+                  Try 4 sample refund cases with your{' '}
                   <span className="font-semibold text-slate-700">
                     ${threshold.toLocaleString()}
                   </span>{' '}
-                  guardrail.
+                  manual lock limit.
                 </p>
               </div>
 

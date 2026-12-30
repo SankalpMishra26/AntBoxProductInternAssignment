@@ -222,10 +222,10 @@ export default function TicketDetail({
           <div className="flex items-center justify-between px-4 py-2.5 border-b border-slate-100 bg-slate-50/70">
             <div className="flex items-center gap-1.5 text-xs font-semibold text-slate-800">
               <Sparkles className="h-3.5 w-3.5 text-indigo-600" />
-              AI Recommendation &amp; Evidence
+              AI Suggestion
             </div>
             <span className="text-[11px] font-mono text-slate-500">
-              Confidence: {ticket.confidence}%
+              {ticket.confidence}% match
             </span>
           </div>
 
@@ -240,9 +240,9 @@ export default function TicketDetail({
             </div>
 
             {/* Inline Citation Chips */}
-            <div className="flex flex-wrap items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2 pt-0.5">
               <span className="text-[11px] font-medium text-slate-400">
-                Citations:
+                Sources:
               </span>
               {ticket.citations.map((cite) => (
                 <button

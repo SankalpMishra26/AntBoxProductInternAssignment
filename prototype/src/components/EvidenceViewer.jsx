@@ -135,10 +135,10 @@ export default function EvidenceViewer({
       <div className="px-4 py-3 border-b border-slate-200 bg-white">
         <div className="flex items-center justify-between">
           <h2 className="text-xs font-semibold uppercase tracking-wider text-slate-500">
-            Source Policy &amp; Evidence
+            Policy &amp; Sources
           </h2>
           <span className="text-[11px] text-slate-400">
-            Click citations to jump
+            Click a source to highlight
           </span>
         </div>
 
